@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AURUM | Luxury Real Estate</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-main">AURUM</span>
+        <span class="logo-sub">ESTATES</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#properties" class="nav-link">Properties</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Dark/Light Toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <span class="toggle-icon sun">☀</span>
+          <span class="toggle-icon moon">☾</span>
+        </button>
+        <!-- Hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <!-- Layered background -->
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+      <div class="hero-grid-lines"></div>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal">Curated Luxury Properties</p>
+      <h1 class="hero-headline reveal">
+        Find Your<br/><em>Dream Home</em>
+      </h1>
+      <p class="hero-sub reveal">We connect discerning buyers with extraordinary properties across the world's most sought-after addresses.</p>
+
+      <!-- Search Bar -->
+      <div class="search-bar reveal">
+        <div class="search-field">
+          <label>Location</label>
+          <input type="text" placeholder="City, Neighborhood..." />
+        </div>
+        <div class="search-divider"></div>
+        <div class="search-field">
+          <label>Price Range</label>
+          <select>
+            <option>Any Price</option>
+            <option>$500K – $1M</option>
+            <option>$1M – $3M</option>
+            <option>$3M – $5M</option>
+            <option>$5M+</option>
+          </select>
+        </div>
+        <div class="search-divider"></div>
+        <div class="search-field">
+          <label>Type</label>
+          <select>
+            <option>All Types</option>
+            <option>Villa</option>
+            <option>Penthouse</option>
+            <option>Estate</option>
+            <option>Condo</option>
+          </select>
+        </div>
+        <button class="search-btn">Search</button>
+      </div>
+
+      <!-- Stats -->
+      <div class="hero-stats reveal">
+        <div class="stat">
+          <span class="stat-num" data-target="1200">0</span>+
+          <span class="stat-label">Properties Sold</span>
+        </div>
+        <div class="stat-sep"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="98">0</span>%
+          <span class="stat-label">Client Satisfaction</span>
+        </div>
+        <div class="stat-sep"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="25">0</span>+
+          <span class="stat-label">Years Experience</span>
+        </div>
+      </div>
+    </div>
+
+    <a href="#properties" class="hero-scroll-cta">
+      <span>Explore Properties</span>
+      <span class="scroll-arrow">↓</span>
+    </a>
+  </section>
+
+  <!-- ===== FEATURED PROPERTIES ===== -->
+  <section class="featured" id="properties">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Handpicked Selection</p>
+        <h2 class="section-title">Featured <em>Properties</em></h2>
+        <div class="gold-line"></div>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="filter-tabs reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="sale">For Sale</button>
+        <button class="filter-btn" data-filter="rent">For Rent</button>
+        <button class="filter-btn" data-filter="luxury">Luxury</button>
+        <button class="filter-btn" data-filter="new">New</button>
+      </div>
+
+      <!-- Property Grid -->
+      <div class="property-grid" id="propertyGrid">
+
+        <!-- Card 1 -->
+        <article class="property-card reveal" data-category="sale luxury">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80" alt="Modern Villa" loading="lazy" />
+            <span class="card-badge">For Sale</span>
+            <span class="card-badge badge-luxury">Luxury</span>
+            <div class="card-overlay">
+              <button class="card-cta">View Details</button>
+            </div>
+          </div>
+          <div class="card-body">
+            <p class="card-price">$4,850,000</p>
+            <h3 class="card-title">Sunset Ridge Villa</h3>
+            <p class="card-location">📍 Beverly Hills, CA</p>
+            <div class="card-specs">
+              <span>🛏 6 Beds</span>
+              <span>🚿 5 Baths</span>
+              <span>📐 7,200 sqft</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="property-card reveal" data-category="rent">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80" alt="Penthouse" loading="lazy" />
+            <span class="card-badge badge-rent">For Rent</span>
+            <div class="card-overlay">
+              <button class="card-cta">View Details</button>
+            </div>
+          </div>
+          <div class="card-body">
+            <p class="card-price">$28,000 / mo</p>
+            <h3 class="card-title">Sky Penthouse 42F</h3>
+            <p class="card-location">📍 Manhattan, NY</p>
+            <div class="card-specs">
+              <span>🛏 4 Beds</span>
+              <span>🚿 4 Baths</span>
+              <span>📐 4,800 sqft</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="property-card reveal" data-category="sale luxury new">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80" alt="Estate" loading="lazy" />
+            <span class="card-badge">For Sale</span>
+            <span class="card-badge badge-new">New</span>
+            <div class="card-overlay">
+              <button class="card-cta">View Details</button>
+            </div>
+          </div>
+          <div class="card-body">
+            <p class="card-price">$12,200,000</p>
+            <h3 class="card-title">Malibu Ocean Estate</h3>
+            <p class="card-location">📍 Malibu, CA</p>
+            <div class="card-specs">
+              <span>🛏 8 Beds</span>
+              <span>🚿 7 Baths</span>
+              <span>📐 11,500 sqft</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="property-card reveal" data-category="sale">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=800&q=80" alt="Modern House" loading="lazy" />
+            <span class="card-badge">For Sale</span>
+            <div class="card-overlay">
+              <button class="card-cta">View Details</button>
+            </div>
+          </div>
+          <div class="card-body">
+            <p class="card-price">$2,100,000</p>
+            <h3 class="card-title">Hillcrest Modern</h3>
+            <p class="card-location">📍 Scottsdale, AZ</p>
+            <div class="card-specs">
+              <span>🛏 5 Beds</span>
+              <span>🚿 4 Baths</span>
+              <span>📐 5,100 sqft</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="property-card reveal" data-category="rent luxury">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=80" alt="Luxury Home" loading="lazy" />
+            <span class="card-badge badge-rent">For Rent</span>
+            <span class="card-badge badge-luxury">Luxury</span>
+            <div class="card-overlay">
+              <button class="card-cta">View Details</button>
+            </div>
+          </div>
+          <div class="card-body">
+            <p class="card-price">$18,500 / mo</p>
+            <h3 class="card-title">Lakeside Retreat</h3>
+            <p class="card-location">📍 Lake Tahoe, NV</p>
+            <div class="card-specs">
+              <span>🛏 5 Beds</span>
+              <span>🚿 4 Baths</span>
+              <span>📐 6,300 sqft</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="property-card reveal" data-category="sale new">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=800&q=80" alt="Contemporary Home" loading="lazy" />
+            <span class="card-badge">For Sale</span>
+            <span class="card-badge badge-new">New</span>
+            <div class="card-overlay">
+              <button class="card-cta">View Details</button>
+            </div>
+          </div>
+          <div class="card-body">
+            <p class="card-price">$1,750,000</p>
+            <h3 class="card-title">The Woodland House</h3>
+            <p class="card-location">📍 Portland, OR</p>
+            <div class="card-specs">
+              <span>🛏 4 Beds</span>
+              <span>🚿 3 Baths</span>
+              <span>📐 3,800 sqft</span>
+            </div>
+          </div>
+        </article>
+
+      </div><!-- /property-grid -->
+
+      <div class="load-more-wrap reveal">
+        <button class="btn-outline" id="loadMoreBtn">Load More Properties</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <div class="container about-inner">
+      <div class="about-image reveal">
+        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=900&q=80" alt="Luxury interior" loading="lazy" />
+        <div class="about-badge">
+          <span class="ab-num">25</span>
+          <span class="ab-txt">Years of<br/>Excellence</span>
+        </div>
+      </div>
+      <div class="about-text reveal">
+        <p class="section-eyebrow">Who We Are</p>
+        <h2 class="section-title">A Legacy of <em>Exceptional</em> Real Estate</h2>
+        <div class="gold-line"></div>
+        <p class="about-body">
+          AURUM Estates was founded on a singular belief: that every home transaction should be as extraordinary as the property itself. Since 1999, we have guided clients through some of the world's most significant real estate acquisitions.
+        </p>
+        <p class="about-body">
+          Our team of seasoned advisors combines deep local expertise with a global network, ensuring that whether you are buying, selling, or leasing, every decision is made with precision, integrity, and unmatched discretion.
+        </p>
+        <div class="about-pillars">
+          <div class="pillar">
+            <span class="pillar-icon">◆</span>
+            <span>Integrity First</span>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon">◆</span>
+            <span>Global Reach</span>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon">◆</span>
+            <span>White-Glove Service</span>
+          </div>
+        </div>
+        <a href="#contact" class="btn-gold">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">What We Offer</p>
+        <h2 class="section-title">Our <em>Services</em></h2>
+        <div class="gold-line"></div>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-icon">🏠</div>
+          <h3>Buy a Property</h3>
+          <p>Navigate the buying process with confidence. Our advisors curate properties that match your lifestyle and investment goals, handling every detail from search to closing.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">🤝</div>
+          <h3>Sell Your Home</h3>
+          <p>Maximize your property's value with our premium marketing strategy, professional staging, and access to our exclusive network of pre-qualified buyers.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">🗝️</div>
+          <h3>Luxury Rentals</h3>
+          <p>Discover extraordinary rental properties or find the perfect tenants for your home through our vetted, confidential rental placement service.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">📊</div>
+          <h3>Investment Consulting</h3>
+          <p>Grow your real estate portfolio with data-driven insights, market forecasting, and bespoke investment strategies from our senior advisors.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Client Stories</p>
+        <h2 class="section-title">What Our Clients <em>Say</em></h2>
+        <div class="gold-line"></div>
+      </div>
+      <div class="slider-wrap reveal">
+        <div class="slider" id="testimonialSlider">
+          <div class="slide active">
+            <blockquote class="testimonial-quote">"AURUM didn't just find us a house — they found us a home that tells our story. The process was seamless, personal, and truly extraordinary."</blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar">JM</div>
+              <div>
+                <p class="author-name">James & Maria Thornton</p>
+                <p class="author-role">Purchased in Beverly Hills, CA</p>
+              </div>
+            </div>
+          </div>
+          <div class="slide">
+            <blockquote class="testimonial-quote">"From first viewing to closing, our AURUM advisor was with us every step. Their market knowledge is second to none, and our property sold in 11 days above asking."</blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar">SK</div>
+              <div>
+                <p class="author-name">Sofia Kaluza</p>
+                <p class="author-role">Sold in Manhattan, NY</p>
+              </div>
+            </div>
+          </div>
+          <div class="slide">
+            <blockquote class="testimonial-quote">"As an international buyer, I needed a team I could trust completely. AURUM provided exactly that — flawless execution, absolute discretion, and an outstanding result."</blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar">RH</div>
+              <div>
+                <p class="author-name">Rashid Al-Hamdan</p>
+                <p class="author-role">Purchased in Miami, FL</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn" id="prevBtn" aria-label="Previous">←</button>
+          <div class="slider-dots" id="sliderDots"></div>
+          <button class="slider-btn" id="nextBtn" aria-label="Next">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="contact">
+    <div class="container contact-inner">
+      <div class="contact-info reveal">
+        <p class="section-eyebrow">Reach Out</p>
+        <h2 class="section-title">Let's Find Your <em>Perfect</em> Property</h2>
+        <div class="gold-line"></div>
+        <div class="contact-details">
+          <div class="contact-item">
+            <span class="contact-icon">📍</span>
+            <div>
+              <p class="ci-label">Visit Us</p>
+              <p>One Luxury Plaza, 5th Ave<br/>New York, NY 10001</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">📞</span>
+            <div>
+              <p class="ci-label">Call Us</p>
+              <p>+1 (800) AURUM-RE</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">✉️</span>
+            <div>
+              <p class="ci-label">Email Us</p>
+              <p>hello@aurumestates.com</p>
+            </div>
+          </div>
+        </div>
+        <!-- Map Placeholder -->
+        <div class="map-placeholder">
+          <div class="map-inner">
+            <span>📍</span>
+            <p>Map — AURUM Estates HQ<br/>5th Avenue, New York</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap reveal">
+        <form class="contact-form" id="contactForm" novalidate>
+          <h3 class="form-title">Send a Message</h3>
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Your full name" required />
+            <span class="form-error" id="nameError"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="you@example.com" required />
+            <span class="form-error" id="emailError"></span>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone (Optional)</label>
+            <input type="tel" id="phone" placeholder="+1 (555) 000-0000" />
+          </div>
+          <div class="form-group">
+            <label for="interest">I'm Interested In</label>
+            <select id="interest">
+              <option>Buying a Property</option>
+              <option>Selling My Home</option>
+              <option>Rental Options</option>
+              <option>Investment Advice</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="4" placeholder="Tell us about your dream property..." required></textarea>
+            <span class="form-error" id="messageError"></span>
+          </div>
+          <button type="submit" class="btn-gold full-width">Send Message</button>
+          <p class="form-success" id="formSuccess">✓ Thank you! We'll be in touch shortly.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <span class="logo-main">AURUM</span>
+          <span class="logo-sub">ESTATES</span>
+        </a>
+        <p class="footer-tagline">Exceptional properties for discerning clients. Redefining luxury real estate since 1999.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Instagram">IG</a>
+          <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+          <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+          <a href="#" class="social-link" aria-label="Facebook">fb</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#properties">Properties</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">Properties</h4>
+        <ul class="footer-links">
+          <li><a href="#">For Sale</a></li>
+          <li><a href="#">For Rent</a></li>
+          <li><a href="#">Luxury Villas</a></li>
+          <li><a href="#">Penthouses</a></li>
+          <li><a href="#">New Listings</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">Contact</h4>
+        <ul class="footer-links no-hover">
+          <li>One Luxury Plaza, 5th Ave</li>
+          <li>New York, NY 10001</li>
+          <li>+1 (800) AURUM-RE</li>
+          <li>hello@aurumestates.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 AURUM Estates. All rights reserved.</p>
+      <p>Privacy Policy · Terms of Service</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
